@@ -1,4 +1,4 @@
-# Welcome to home page of the Q2MM Wiki! 
+# Q2MM Wiki 
 
 Q2MM is...
 
